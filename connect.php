@@ -22,7 +22,7 @@ mysqli_real_connect($connected, $hostName, $dbUser, $dbPassword, $dbName, 3306, 
 /*
 $hostName = "localhost";
 $dbUser = "root";
-$dbPassword = "12345";
+$dbPassword = "xxxxx";
 $dbName = "urbanedenbaza";
 
 $connected = mysqli_connect($hostName, $dbUser, $dbPassword, $dbName, 3306);
