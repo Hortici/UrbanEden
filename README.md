@@ -29,7 +29,7 @@ PHP, MySQL
 Figma, Illustrator
 
 ## Demo
-- 🚀️ [urbaneden.azurewebsites.net](https://urbaneden.azurewebsites.net/)
+- 🚀️ [urbaneden.azurewebsites.net](https://urbaneden.azurewebsites.net/) -UNAVAILABLE
 <br>
 
 ## Showcase dizajna
