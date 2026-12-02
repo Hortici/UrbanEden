@@ -8,11 +8,10 @@ if (session_status() == PHP_SESSION_NONE) {
 
 /*Spajanje na Azure serverbazu*/
 
-$hostName = "urban-eden-server.mysql.database.azure.com";
-$dbUser = "ueAdmin";
-$dbPassword = "theUrbanAd123";
-$dbName = "urbanedenbaza";
-$sslmode="require";
+$hostName = getenv('DB_HOST');
+$dbUser = getenv('DB_USER');
+$dbPassword = getenv('DB_PASSWORD');
+$dbName = getenv('DB_NAME');
 
 $connected = mysqli_init();
 mysqli_ssl_set($connected,NULL,NULL, "bazaExport/DigiCertGlobalRootCA.pem", NULL, NULL);
