@@ -73,15 +73,6 @@ CREATE TABLE `korisnici` (
   `password` varchar(255) NOT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 
---
--- Dumping data for table `korisnici`
---
-
-INSERT INTO `korisnici` (`id`, `ime`, `email`, `password`) VALUES
-(1, 'Marko', 'faletar.marko@gmail.com', '$2y$10$UKBnH4edEtC2k8LBJo86sOIY30ZM4RLB4Dewtt6nHNUWdhkvdjy0O'),
-(2, 'Marko', 'faletar.marko@gmail.com', '$2y$10$YeufszDv8SQJ6.jk.fhjjeGZ4PpDATbpJaUUhkeinbg9P4M9Sjzq6'),
-(3, 'mark', 'mark@gmail.com', '$2y$10$wz95JrdShipUHyg3ucpVvu2btIHpVtdNy6tLjy.exWXt3.rt4zVfe'),
-(4, 'mark2', 'mark2@gmail.com', '$2y$10$G1Fl2R8MPhaUUBEqvcJ9OOjj62nrVQs9BVdyz31VVs1kA5HvbA5Ja');
 
 --
 -- Indexes for dumped tables
@@ -113,7 +104,7 @@ ALTER TABLE `biljke`
 -- AUTO_INCREMENT for table `korisnici`
 --
 ALTER TABLE `korisnici`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=5;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=1;
 COMMIT;
 
 /*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
